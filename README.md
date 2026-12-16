@@ -27,3 +27,7 @@ O script compila, fecha o Cafezinho se estiver aberto, substitui a versão em
 | `Cafezinho.swift` | o app |
 | `icone.swift` | desenha a logo e gera `AppIcon.icns` |
 | `build.sh` | compila e instala |
+
+## Licença
+
+[MIT](LICENSE)
