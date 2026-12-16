@@ -1,5 +1,7 @@
 # Cafezinho ☕
 
+![Animação: um clique na xícara e a tela do Mac fica acordada](docs/cafezinho.gif)
+
 App de barra de menu para macOS que mantém a tela acordada, como `caffeinate -d`.
 
 - **Clique esquerdo** na xícara: liga ou desliga.
